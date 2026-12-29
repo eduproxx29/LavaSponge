@@ -1,0 +1,6 @@
+name: LavaSponge
+version: 1.0
+main: com.eduproxx.lavasponge.LavaSponge
+api-version: '1.21'
+author: EDUPROXX29
+description: Esponja de obsidiana crafteable que absorbe lava de cuevas y se puede vaciar.
